@@ -1,0 +1,14 @@
+# Keep test and repo tooling out of Composer/PIE distribution archives
+/tests/ export-ignore
+/phpunit.xml export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.github/ export-ignore
+/.unlazy/ export-ignore
+/.okf/ export-ignore
+/docs/ export-ignore
+/AGENTS.md export-ignore
+/CLAUDE.md export-ignore
+/libmpsse/*.c linguist-vendored
+/libmpsse/*.h linguist-vendored
+/libmpsse/LICENSE linguist-vendored
